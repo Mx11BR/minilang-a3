@@ -1,0 +1,8 @@
+programa demosemantico;
+var x : inteiro;
+var ativo : booleano;
+x = 5;
+ativo = x + 1;
+se (x) escreva(x);
+leia(idade);
+fim.

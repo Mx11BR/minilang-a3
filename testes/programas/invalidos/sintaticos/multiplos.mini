@@ -1,0 +1,11 @@
+# recuperação em modo pânico: três erros reportados numa execução
+programa sin11;
+var x, y : inteiro;
+x = (1 + 2;
+y = 3 * ;
+escreva(x y);
+x = x + 1;
+fim.
+# ESPERADO: sintatico 4:11
+# ESPERADO: sintatico 5:9
+# ESPERADO: sintatico 6:11

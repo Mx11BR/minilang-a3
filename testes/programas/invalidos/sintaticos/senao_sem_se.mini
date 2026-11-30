@@ -1,0 +1,6 @@
+programa sin3;
+var x : inteiro;
+x = 1;
+senão escreva(x);
+fim.
+# ESPERADO: sintatico 4:1

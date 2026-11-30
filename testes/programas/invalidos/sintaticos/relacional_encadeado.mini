@@ -1,0 +1,7 @@
+programa sin4;
+var a : inteiro;
+var ok : booleano;
+a = 2;
+ok = 1 < a < 3;
+fim.
+# ESPERADO: sintatico 5:12

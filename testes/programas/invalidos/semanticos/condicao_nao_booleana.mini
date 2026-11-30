@@ -1,0 +1,8 @@
+programa sem4;
+var x : inteiro;
+x = 3;
+se (x) escreva(x);
+enquanto (x - 1) x = x - 1;
+fim.
+# ESPERADO: semantico 4:5
+# ESPERADO: semantico 5:13

@@ -1,0 +1,5 @@
+programa lex1;
+var x : inteiro;
+x = 5 $ 3;
+fim.
+# ESPERADO: lexico 3:7

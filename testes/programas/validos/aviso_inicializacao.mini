@@ -1,0 +1,12 @@
+# Válido, mas gera avisos (bônus): variável lida antes de inicializada
+programa avisos;
+var x, y, z : inteiro;
+var c : booleano;
+leia(c);
+se (c) y = 1;
+escreva(x, y);
+z = 5;
+escreva(z);
+fim.
+# AVISO: semantico 7:9
+# AVISO: semantico 7:12

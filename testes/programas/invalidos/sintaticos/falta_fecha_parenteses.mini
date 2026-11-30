@@ -1,0 +1,8 @@
+programa sin2;
+var x : inteiro;
+x = 1;
+se (x > 0 {
+    escreva(x);
+}
+fim.
+# ESPERADO: sintatico 4:11

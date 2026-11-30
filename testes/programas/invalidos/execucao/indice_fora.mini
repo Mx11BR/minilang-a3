@@ -1,0 +1,8 @@
+programa exe2;
+var v : inteiro[3];
+var i : inteiro;
+leia(i);
+v[i] = 1;
+fim.
+# ENTRADA: 7
+# ESPERADO: execucao 5

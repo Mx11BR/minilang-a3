@@ -1,0 +1,12 @@
+# Máximo divisor comum (algoritmo de Euclides)
+programa mdc;
+var a, b, r : inteiro;
+leia(a);
+leia(b);
+enquanto (b != 0) {
+    r = a % b;
+    a = b;
+    b = r;
+}
+escreva(a);
+fim.

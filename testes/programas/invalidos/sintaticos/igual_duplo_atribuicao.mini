@@ -1,0 +1,5 @@
+programa sin7;
+var x : inteiro;
+x == 1;
+fim.
+# ESPERADO: sintatico 3:3

@@ -1,0 +1,6 @@
+programa sem11;
+var flags : booleano[4];
+var w : inteiro[0];
+fim.
+# ESPERADO: semantico 2:5
+# ESPERADO: semantico 3:5

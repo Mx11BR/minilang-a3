@@ -1,0 +1,11 @@
+programa sem6;
+var x : inteiro;
+var b : booleano;
+x = 1;
+b = x e verdadeiro;
+b = não x;
+b = x < verdadeiro;
+fim.
+# ESPERADO: semantico 5:7
+# ESPERADO: semantico 6:5
+# ESPERADO: semantico 7:7

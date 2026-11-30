@@ -1,0 +1,8 @@
+# leia aceita inteiro e booleano
+programa leiabool;
+var b : booleano;
+var n : inteiro;
+leia(b);
+leia(n);
+se (b) escreva(n * 2); senão escreva(n);
+fim.

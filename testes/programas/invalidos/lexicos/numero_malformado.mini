@@ -1,0 +1,5 @@
+programa lex3;
+var x : inteiro;
+x = 12abc + 1;
+fim.
+# ESPERADO: lexico 3:5

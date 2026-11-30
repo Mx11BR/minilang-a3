@@ -1,0 +1,7 @@
+programa sem8;
+var x : inteiro;
+var b : booleano;
+x = 1;
+b = x == verdadeiro;
+fim.
+# ESPERADO: semantico 5:7

@@ -1,0 +1,5 @@
+programa lex4;
+var x : inteiro;
+x = 99999999999;
+fim.
+# ESPERADO: lexico 3:5

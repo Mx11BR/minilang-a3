@@ -1,0 +1,12 @@
+programa sem9;
+var v : inteiro[3];
+var x : inteiro;
+x = v + 1;
+v = 5;
+leia(v);
+escreva(v);
+fim.
+# ESPERADO: semantico 4:7
+# ESPERADO: semantico 5:1
+# ESPERADO: semantico 6:6
+# ESPERADO: semantico 7:9

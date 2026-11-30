@@ -1,0 +1,36 @@
+(* Gramática da MiniLang em EBNF  —  { x } = zero ou mais, [ x ] = opcional *)
+
+programa    = "programa" ID ";" { item } "fim" "." ;
+item        = declaracao | comando ;
+declaracao  = "var" ID { "," ID } ":" tipo ";" ;
+tipo        = ( "inteiro" | "booleano" ) [ "[" NUM "]" ] ;     (* [NUM] = extensão B *)
+
+comando     = atribuicao | condicional | repeticao | escrita | leitura | bloco ;
+bloco       = "{" { item } "}" ;
+atribuicao  = variavel "=" expressao ";" ;
+condicional = "se" "(" expressao ")" comando [ "senão" comando ] ;
+repeticao   = "enquanto" "(" expressao ")" comando ;
+escrita     = "escreva" "(" expressao { "," expressao } ")" ";" ;
+leitura     = "leia" "(" variavel ")" ";" ;
+variavel    = ID [ "[" expressao "]" ] ;
+
+(* Expressões: um nível por precedência, do menor para o maior *)
+expressao   = exp_ou ;
+exp_ou      = exp_e { "ou" exp_e } ;                                (* esq. *)
+exp_e       = exp_nao { "e" exp_nao } ;                             (* esq. *)
+exp_nao     = "não" exp_nao | exp_rel ;                             (* prefixo *)
+exp_rel     = exp_soma [ op_rel exp_soma ] ;                        (* não assoc. *)
+op_rel      = "==" | "!=" | "<" | "<=" | ">" | ">=" ;
+exp_soma    = exp_mult { ( "+" | "-" ) exp_mult } ;                 (* esq. *)
+exp_mult    = exp_unaria { ( "*" | "/" | "%" ) exp_unaria } ;       (* esq. *)
+exp_unaria  = "-" exp_unaria | primario ;                           (* prefixo *)
+primario    = NUM | "verdadeiro" | "falso" | variavel | "(" expressao ")" ;
+
+(* Tokens (definidos pelo AFD em compilador/lexico.py) *)
+ID          = letra { letra | digito | "_" } ;    (* exceto palavras reservadas *)
+NUM         = digito { digito } ;                 (* 0 .. 2147483647 *)
+comentario  = "#" { qualquer caractere exceto nova linha } ;   (* descartado *)
+
+(* Dangling else: "se (a) se (b) c; senão d;" é ambíguo nesta gramática.
+   Resolução: o "senão" associa-se ao "se" mais próximo (o parser consome
+   o "senão" de forma gulosa), como em C, Java e Pascal. *)

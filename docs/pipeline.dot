@@ -1,0 +1,20 @@
+digraph P {
+  rankdir=TB; dpi=200; nodesep=0.3; ranksep=0.35;
+  node [shape=box, style="rounded,filled", fillcolor="#eef3f9", color="#1f4e79", fontname="Helvetica", fontsize=11];
+  edge [fontname="Helvetica", fontsize=9, color="#444444"];
+  src [label="código-fonte\n.mini", shape=note, fillcolor="#ffffff"];
+  lex [label="Léxico\n(AFD)"];
+  sin [label="Sintático\n(LL(1) + AST)"];
+  sem [label="Semântico\n(tabela de símbolos)"];
+  tac [label="Gerador\nTAC"];
+  opt [label="Otimizador"];
+  vm  [label="Máquina\nvirtual"];
+  out [label="saída", shape=note, fillcolor="#ffffff"];
+  src -> lex; lex -> sin [label="tokens"]; sin -> sem [label="AST"];
+  sem -> tac [label="AST anotada"]; tac -> opt [label="TAC"]; opt -> vm [label="TAC\notimizado"]; vm -> out;
+  err [label="Relatório de diagnósticos\n(fase, linha, coluna, mensagem)", shape=box, style="rounded,dashed", fillcolor="#ffffff", color="#b03030", fontcolor="#b03030", fontsize=10];
+  {rank=same; src; lex; sin; sem; tac; opt; vm; out;}
+  lex -> err [style=dashed, color="#b03030", arrowsize=0.6];
+  sin -> err [style=dashed, color="#b03030", arrowsize=0.6];
+  sem -> err [style=dashed, color="#b03030", arrowsize=0.6];
+}

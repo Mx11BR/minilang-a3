@@ -1,0 +1,11 @@
+# variável declarada dentro do bloco não existe fora dele
+programa sem12;
+var x : inteiro;
+x = 1;
+{
+    var interna : inteiro;
+    interna = x;
+}
+escreva(interna);
+fim.
+# ESPERADO: semantico 9:9

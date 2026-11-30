@@ -1,0 +1,6 @@
+programa exe3;
+var x : inteiro;
+leia(x);
+fim.
+# ENTRADA: abc
+# ESPERADO: execucao 3

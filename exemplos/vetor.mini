@@ -1,0 +1,38 @@
+# Extensão B: vetores unidimensionais de inteiros
+# Lê 5 números, ordena com bubble sort e mostra soma, maior e o vetor ordenado
+programa ordena;
+
+var v : inteiro[5];
+var i, j, aux, soma : inteiro;
+var trocou : booleano;
+
+i = 0;
+enquanto (i < 5) {
+    leia(v[i]);
+    i = i + 1;
+}
+
+trocou = verdadeiro;
+enquanto (trocou) {
+    trocou = falso;
+    j = 0;
+    enquanto (j < 4) {
+        se (v[j] > v[j + 1]) {
+            aux = v[j];
+            v[j] = v[j + 1];
+            v[j + 1] = aux;
+            trocou = verdadeiro;
+        }
+        j = j + 1;
+    }
+}
+
+soma = 0;
+i = 0;
+enquanto (i < 5) {
+    soma = soma + v[i];
+    escreva(v[i]);
+    i = i + 1;
+}
+escreva(soma, v[4]);
+fim.

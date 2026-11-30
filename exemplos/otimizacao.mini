@@ -1,0 +1,20 @@
+# Programa feito para demonstrar as otimizações (compare com --comparar)
+programa otimiza;
+
+var a, b, c, x : inteiro;
+var tabela : inteiro[4];
+var debug : booleano;
+
+a = 2 * 3 + 4;          # dobramento: a = 10
+b = a * 1 + 0;          # simplificação algébrica + propagação: b = 10
+c = (a + b) * (8 / 4);  # c = 40
+debug = falso;
+
+se (debug) {            # condição constante: bloco inteiro removido
+    escreva(a, b, c);
+}
+
+tabela[2] = c - 1;      # índice constante válido: checagem de limite removida
+leia(x);
+escreva(tabela[2] + x * 0, c % 7);
+fim.

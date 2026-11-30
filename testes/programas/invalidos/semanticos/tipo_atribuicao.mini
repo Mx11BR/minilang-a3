@@ -1,0 +1,8 @@
+programa sem3;
+var x : inteiro;
+var b : booleano;
+b = x + 1;
+x = verdadeiro;
+fim.
+# ESPERADO: semantico 4:3
+# ESPERADO: semantico 5:3

@@ -1,0 +1,4 @@
+programa sem7;
+leia(idade);
+fim.
+# ESPERADO: semantico 2:6

@@ -1,0 +1,11 @@
+programa sem5;
+var x : inteiro;
+var b : booleano;
+b = verdadeiro;
+x = b + 1;
+x = 2 * falso;
+x = -b;
+fim.
+# ESPERADO: semantico 5:7
+# ESPERADO: semantico 6:7
+# ESPERADO: semantico 7:5

@@ -1,0 +1,16 @@
+# vários erros semânticos reportados numa única execução
+programa sem13;
+var a : inteiro;
+var a : inteiro;
+var ok : booleano;
+a = 1;
+ok = a;
+se (a + 1) escreva(a);
+b = 2;
+escreva(ok + 1);
+fim.
+# ESPERADO: semantico 4:5
+# ESPERADO: semantico 7:4
+# ESPERADO: semantico 8:7
+# ESPERADO: semantico 9:1
+# ESPERADO: semantico 10:12

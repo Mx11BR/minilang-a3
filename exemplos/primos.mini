@@ -1,0 +1,19 @@
+# Lista os números primos até n usando curto-circuito em 'e'
+programa primos;
+
+var n, k, d : inteiro;
+var primo : booleano;
+
+leia(n);
+k = 2;
+enquanto (k <= n) {
+    primo = verdadeiro;
+    d = 2;
+    enquanto (primo e d * d <= k) {
+        se (k % d == 0) primo = falso;
+        d = d + 1;
+    }
+    se (primo) escreva(k);
+    k = k + 1;
+}
+fim.

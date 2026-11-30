@@ -1,0 +1,13 @@
+# Sequência de Fibonacci armazenada em vetor (extensão B)
+programa fibonacci;
+var fib : inteiro[10];
+var i : inteiro;
+fib[0] = 0;
+fib[1] = 1;
+i = 2;
+enquanto (i < 10) {
+    fib[i] = fib[i - 1] + fib[i - 2];
+    i = i + 1;
+}
+escreva(fib[0], fib[1], fib[2], fib[3], fib[4], fib[5], fib[6], fib[7], fib[8], fib[9]);
+fim.

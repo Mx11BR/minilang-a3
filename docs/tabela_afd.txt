@@ -1,0 +1,36 @@
+Tabela de transição δ do AFD léxico ('-' = sem transição; 'simples' = + - * / % ( ) { } [ ] ; : , .)
+
+estado            letra       digito      _           =           <           >           !           #           espaco      nova_linha  simples     outro       final?
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+* q0              q_id        q_num       q_erro_car  q_atrib     q_menor     q_maior     q_excl      q_coment    q_esp       q_esp       q_<símbolo> q_erro_car  não
+  q_id            q_id        q_id        q_id        -           -           -           -           -           -           -           -           -           ID
+  q_num           q_num_mal   q_num       q_num_mal   -           -           -           -           -           -           -           -           -           NUM
+  q_num_mal       q_num_mal   q_num_mal   q_num_mal   -           -           -           -           -           -           -           -           -           ERRO_NUM
+  q_esp           -           -           -           -           -           -           -           -           q_esp       q_esp       -           -           _ESPACO
+  q_coment        q_coment    q_coment    q_coment    q_coment    q_coment    q_coment    q_coment    q_coment    q_coment    -           q_coment    q_coment    _COMENTARIO
+  q_atrib         -           -           -           q_igual     -           -           -           -           -           -           -           -           ATRIB
+  q_menor         -           -           -           q_menor_igu -           -           -           -           -           -           -           -           MENOR
+  q_maior         -           -           -           q_maior_igu -           -           -           -           -           -           -           -           MAIOR
+  q_excl          -           -           -           q_diferente -           -           -           -           -           -           -           -           ERRO_EXCL
+  q_mais          -           -           -           -           -           -           -           -           -           -           -           -           MAIS
+  q_menos         -           -           -           -           -           -           -           -           -           -           -           -           MENOS
+  q_mult          -           -           -           -           -           -           -           -           -           -           -           -           MULT
+  q_div           -           -           -           -           -           -           -           -           -           -           -           -           DIV
+  q_mod           -           -           -           -           -           -           -           -           -           -           -           -           MOD
+  q_abre_par      -           -           -           -           -           -           -           -           -           -           -           -           ABRE_PAR
+  q_fecha_par     -           -           -           -           -           -           -           -           -           -           -           -           FECHA_PAR
+  q_abre_chave    -           -           -           -           -           -           -           -           -           -           -           -           ABRE_CHAVE
+  q_fecha_chave   -           -           -           -           -           -           -           -           -           -           -           -           FECHA_CHAVE
+  q_abre_col      -           -           -           -           -           -           -           -           -           -           -           -           ABRE_COL
+  q_fecha_col     -           -           -           -           -           -           -           -           -           -           -           -           FECHA_COL
+  q_ponto_virgula -           -           -           -           -           -           -           -           -           -           -           -           PONTO_VIRGULA
+  q_dois_pontos   -           -           -           -           -           -           -           -           -           -           -           -           DOIS_PONTOS
+  q_virgula       -           -           -           -           -           -           -           -           -           -           -           -           VIRGULA
+  q_ponto         -           -           -           -           -           -           -           -           -           -           -           -           PONTO
+  q_igual         -           -           -           -           -           -           -           -           -           -           -           -           IGUAL
+  q_menor_igual   -           -           -           -           -           -           -           -           -           -           -           -           MENOR_IGUAL
+  q_maior_igual   -           -           -           -           -           -           -           -           -           -           -           -           MAIOR_IGUAL
+  q_diferente     -           -           -           -           -           -           -           -           -           -           -           -           DIFERENTE
+  q_erro_car      -           -           -           -           -           -           -           -           -           -           -           -           ERRO_CAR
+
+* = estado inicial; q_<símbolo> = um estado final próprio para cada símbolo simples (q_mais, q_abre_par, ...).

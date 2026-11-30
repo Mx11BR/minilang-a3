@@ -1,0 +1,8 @@
+# Precedência e associatividade de operadores
+programa precedencia;
+escreva(2 + 3 * 4, (2 + 3) * 4, 10 - 4 - 3, 100 / 10 / 5);
+escreva(-7 / 2, -7 % 2, 7 % -2, - - 3, 2 * -3);
+escreva(não falso e falso, verdadeiro ou falso e falso);
+escreva(não 1 > 2, 1 + 2 == 3, 5 % 3 * 2 != 4);
+escreva(1 < 2 e 2 < 3 ou falso, (1 < 2) == (3 < 4));
+fim.

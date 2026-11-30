@@ -1,0 +1,10 @@
+# vários erros léxicos numa única execução (o léxico continua após cada um)
+programa lex6;
+var x : inteiro;
+x = 1 & 2;
+x = 3 ? 4;
+    escreva(x @ 1);
+fim.
+# ESPERADO: lexico 4:7
+# ESPERADO: lexico 5:7
+# ESPERADO: lexico 6:15

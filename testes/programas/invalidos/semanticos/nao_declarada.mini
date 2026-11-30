@@ -1,0 +1,5 @@
+programa sem1;
+var x : inteiro;
+x = y + 1;
+fim.
+# ESPERADO: semantico 3:5

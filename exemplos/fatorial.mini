@@ -1,0 +1,18 @@
+# Calcula o fatorial de um número lido da entrada
+programa fatorial;
+
+var n, i, fat : inteiro;
+
+leia(n);
+se (n < 0) {
+    escreva(-1);
+} senão {
+    fat = 1;
+    i = 2;
+    enquanto (i <= n) {
+        fat = fat * i;
+        i = i + 1;
+    }
+    escreva(n, fat);
+}
+fim.

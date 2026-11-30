@@ -1,0 +1,12 @@
+programa sem10;
+var v : inteiro[3];
+var x : inteiro;
+v[verdadeiro] = 1;
+v[3] = 2;
+v[-1] = 0;
+x[0] = 1;
+fim.
+# ESPERADO: semantico 4:3
+# ESPERADO: semantico 5:3
+# ESPERADO: semantico 6:3
+# ESPERADO: semantico 7:1

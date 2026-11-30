@@ -1,0 +1,22 @@
+# Escopos aninhados, sombreamento e dangling else
+programa escopos;
+
+var x : inteiro;
+var pos : booleano;
+
+x = 10;
+{
+    var x : inteiro;       # sombreia o x global
+    x = 99;
+    escreva(x);            # 99
+}
+escreva(x);                # 10
+
+pos = x > 0;
+# dangling else: o senão pertence ao 'se (x > 100)' (o mais próximo)
+se (pos)
+    se (x > 100)
+        escreva(1);
+    senão
+        escreva(2);        # executa: x = 10
+fim.

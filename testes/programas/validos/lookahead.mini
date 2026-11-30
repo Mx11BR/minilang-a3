@@ -1,0 +1,14 @@
+#comentário logo no início
+programa lookahead;  # comentário no fim da linha
+var a,b:inteiro;var ok:booleano;
+a=3;b=4;   # sem espaços entre os tokens
+ok=a<=b;escreva(ok);
+ok=a>=b;escreva(ok);
+ok=a!=b;escreva(ok);
+ok=a==b;escreva(ok);
+ok=a<b;escreva(ok);
+ok=a>b;escreva(ok);
+se(nao ok)escreva(1);senao escreva(0);   # formas sem acento
+se (não ok) escreva(10); senão escreva(20);
+#comentário logo antes do fim
+fim.

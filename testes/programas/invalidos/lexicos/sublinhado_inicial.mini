@@ -1,0 +1,4 @@
+programa lex5;
+var _x : inteiro;
+fim.
+# ESPERADO: lexico 2:5

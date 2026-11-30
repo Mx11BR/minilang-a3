@@ -1,0 +1,6 @@
+programa sin10;
+var x : inteiro;
+x = 0;
+se (x = 1) escreva(x);
+fim.
+# ESPERADO: sintatico 4:7

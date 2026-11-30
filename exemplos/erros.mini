@@ -1,0 +1,12 @@
+# Programa com um erro léxico, um sintático e um semântico (para a demo)
+programa comerros;
+
+var x : inteiro;
+var ok : booleano;
+
+x = 10 @ 2;            # erro léxico: '@'
+se (x > 0 {            # erro sintático: falta ')'
+    x = x - 1;
+}
+ok = x + 1;            # erro semântico: inteiro atribuído a booleano
+fim.

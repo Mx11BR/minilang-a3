@@ -1,0 +1,5 @@
+programa sem2;
+var x : inteiro;
+var x : booleano;
+fim.
+# ESPERADO: semantico 3:5

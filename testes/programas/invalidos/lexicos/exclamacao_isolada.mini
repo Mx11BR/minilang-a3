@@ -1,0 +1,6 @@
+programa lex2;
+var ok : booleano;
+ok = verdadeiro;
+se (!ok) escreva(1);
+fim.
+# ESPERADO: lexico 4:5

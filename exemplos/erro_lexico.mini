@@ -1,0 +1,4 @@
+programa demolexico;
+var total : inteiro;
+total = 10 $ 5;
+fim.

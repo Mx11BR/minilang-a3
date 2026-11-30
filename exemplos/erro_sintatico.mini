@@ -1,0 +1,8 @@
+programa demosintatico;
+var x : inteiro;
+x = 1;
+enquanto (x < 10 {
+    x = x + 1;
+}
+escreva(x)
+fim.

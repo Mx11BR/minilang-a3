@@ -1,0 +1,7 @@
+# 'e' e 'ou' em curto-circuito evitam a divisão por zero
+programa curto;
+var x : inteiro;
+x = 0;
+se (x != 0 e 10 / x > 1) escreva(1); senão escreva(0);
+se (x == 0 ou 10 / x > 1) escreva(2); senão escreva(3);
+fim.

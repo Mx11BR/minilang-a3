@@ -1,0 +1,7 @@
+programa exe1;
+var x : inteiro;
+leia(x);
+escreva(10 / x);
+fim.
+# ENTRADA: 0
+# ESPERADO: execucao 4
